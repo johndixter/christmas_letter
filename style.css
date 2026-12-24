@@ -1,0 +1,106 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url(bgcover.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card {
+    padding: 50px;
+    text-align: center;
+    background-color: #fff;
+    width: 30%;
+    border-radius: 15px;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.card p {
+    color: black;
+    font-size: 1.2rem;
+    font-family: cursive;
+}
+
+.card a {
+    text-decoration: none;
+    background-color: pink;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* FOUR PHOTOS */
+
+.photos {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.photos img {
+    position: absolute;
+    width: 170px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Top Left */
+.photos img:nth-child(1) {
+    top: 15%;
+    left: 10%;
+    transform: rotate(-12deg);
+}
+
+/* Top Right */
+.photos img:nth-child(2) {
+    top: 15%;
+    right: 10%;
+    transform: rotate(12deg);
+}
+
+/* Bottom Left */
+.photos img:nth-child(3) {
+    bottom: 15%;
+    left: 10%;
+    transform: rotate(10deg);
+}
+
+/* Bottom Right */
+.photos img:nth-child(4) {
+    bottom: 15%;
+    right: 10%;
+    transform: rotate(-10deg);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .card {
+        width: 60%;
+        padding: 25px;
+    }
+
+    .photos img {
+        width: 65px;
+        height: 85px;
+    }
+
+    .photos img:nth-child(1),
+    .photos img:nth-child(3) {
+        left: 2%;
+    }
+
+    .photos img:nth-child(2),
+    .photos img:nth-child(4) {
+        right: 2%;
+    }
+}
