@@ -83,15 +83,127 @@ body {
 
 /* MOBILE RESPONSIVE */
 
-@media (max-width: 600px) {
+@media (max-width: 780px) {
     .card {
         width: 60%;
         padding: 25px;
     }
 
     .photos img {
-        width: 65px;
-        height: 85px;
+        width: 80px;
+        height: 100px;
+    }
+
+    .photos img:nth-child(1),
+    .photos img:nth-child(3) {
+        left: 2%;
+    }
+
+    .photos img:nth-child(2),
+    .photos img:nth-child(4) {
+        right: 2%;
+    }
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 1024px) {
+    .card {
+        width: 45%;
+        padding: 35px;
+    }
+
+    .photos img {
+        width: 120px;
+        height: 150px;
+    }
+
+    .photos img:nth-child(1),
+    .photos img:nth-child(3) {
+        left: 5%;
+    }
+
+    .photos img:nth-child(2),
+    .photos img:nth-child(4) {
+        right: 5%;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 780px) {
+    body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+        padding: 20px 0;
+        box-sizing: border-box;
+        background-position: center;
+    }
+
+    .card {
+        width: 65%;
+        max-width: 300px;
+        padding: 25px 15px;
+        box-sizing: border-box;
+        border-radius: 12px;
+    }
+
+    .card p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .card a {
+        display: inline-block;
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+
+    .photos img {
+        width: 120px;
+        height: 140px;
+        border: 3px solid white;
+    }
+
+    /* Top Left */
+    .photos img:nth-child(1) {
+        top: 8%;
+        left: 3%;
+    }
+
+    /* Top Right */
+    .photos img:nth-child(2) {
+        top: 8%;
+        right: 3%;
+    }
+
+    /* Bottom Left */
+    .photos img:nth-child(3) {
+        bottom: 8%;
+        left: 3%;
+    }
+
+    /* Bottom Right */
+    .photos img:nth-child(4) {
+        bottom: 8%;
+        right: 3%;
+    }
+}
+
+/* SMALL MOBILE RESPONSIVE */
+@media (max-width: 380px) {
+    .card {
+        width: 68%;
+        padding: 20px 12px;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+
+    .photos img {
+        width: 50px;
+        height: 70px;
+        border: 2px solid white;
     }
 
     .photos img:nth-child(1),
