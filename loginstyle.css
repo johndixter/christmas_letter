@@ -48,3 +48,88 @@ button {
     margin-top: 10px;
     color: red;
 }
+
+/* TABLET RESPONSIVE */
+@media (max-width: 768px) {
+    .login-container {
+        width: 70%;
+        max-width: 400px;
+        padding: 30px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    input[type="password"] {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #toggle {
+        margin-right: 0;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+    body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 350px;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    #message {
+        font-size: 0.9rem;
+    }
+
+    #toggle {
+        margin-right: 0;
+        translate: -150% -220%;
+    }
+}
+
+/* SMALL MOBILE RESPONSIVE */
+@media (max-width: 360px) {
+    .login-container {
+        padding: 20px 15px;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    button {
+        padding: 10px;
+    }
+
+    #toggle {
+        translate: -130% -220%;
+    }
+}
